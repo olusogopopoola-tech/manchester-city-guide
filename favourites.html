@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Review and remove your saved Manchester attractions.">
+  <meta name="theme-color" content="#112c37">
+  <title>My Places | Discover Manchester</title>
+  <link rel="stylesheet" href="css/mobile.css">
+  <link rel="stylesheet" href="css/desktop.css" media="screen and (min-width: 640px)">
+  <script src="js/data.js" defer></script>
+  <script src="js/main.js" defer></script>
+</head>
+<body class="">
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="index.html" aria-label="Discover Manchester home"><span class="brand-mark" aria-hidden="true">M<span class="brand-dot">.</span></span><span class="brand-text">DISCOVER <b>MANCHESTER</b><small>YOUR CITY, YOUR WAY</small></span></a>
+      <button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open navigation"><span aria-hidden="true">☰</span></button>
+      <nav class="site-nav" id="site-nav" aria-label="Main navigation"><ul><li><a href="index.html" >Home</a></li><li><a href="attractions.html" >Attractions</a></li><li><a href="favourites.html" aria-current="page">My Places <span class="nav-count" data-fav-count>0</span></a></li><li><a href="about.html" >About</a></li><li><a href="contact.html" >Contact</a></li></ul></nav>
+    </div>
+  </header>
+  <main id="main"><section class="page-banner"><div class="shell"><p class="eyebrow">YOUR ITINERARY STARTS HERE</p><h1>My <em>places.</em></h1><p class="lead narrow">Keep interesting attractions together in one list. Your saved choices stay in this browser on this device.</p></div></section><section class="shell section"><div class="results-row"><h2>Your saved attractions</h2><p><strong data-fav-count>0</strong> saved</p></div><div class="card-grid" id="favourites-grid"></div><div id="favourites-empty" class="empty-state" hidden><h3>Nothing saved yet</h3><p>Browse attractions and select Save to begin a Manchester wish list.</p><a class="btn btn-accent" href="attractions.html">Find places</a></div></section></main>
+  <footer class="site-footer"><div class="shell footer-inner"><div><b>Discover Manchester</b><p>Discover the best of Greater Manchester.</p></div><div><p>Explore responsibly. <a href="photo-credits.html">Photo credits</a>. Check venue details before travelling.</p><p>© 2026 Discover Manchester.</p></div></div></footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

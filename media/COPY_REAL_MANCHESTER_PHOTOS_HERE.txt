@@ -1,0 +1,11 @@
+Copy your seven real JPG photographs into this folder with these exact filenames:
+cathedral.jpeg
+museum.jpeg
+park.jpeg
+gallery.jpeg
+library.jpeg
+quays.jpeg
+manchester-skyline.jpeg
+
+If a JPG is missing, the website tries a real online Wikimedia Commons photo, then the supplied SVG illustration.
+See photo-credits.html and PHOTO_CREDITS_AND_INSTRUCTIONS.md for source and licence details.

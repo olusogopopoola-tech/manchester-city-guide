@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="An interactive Manchester city guide with attractions, search and favourites.">
+  <meta name="theme-color" content="#112c37">
+  <title>Home | Discover Manchester</title>
+  <link rel="stylesheet" href="css/mobile.css">
+  <link rel="stylesheet" href="css/desktop.css" media="screen and (min-width: 640px)">
+  <script src="js/data.js" defer></script>
+  <script src="js/main.js" defer></script>
+</head>
+<body class="home-page">
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="index.html" aria-label="Discover Manchester home"><span class="brand-mark" aria-hidden="true">M<span class="brand-dot">.</span></span><span class="brand-text">DISCOVER <b>MANCHESTER</b><small>YOUR CITY, YOUR WAY</small></span></a>
+      <button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open navigation"><span aria-hidden="true">☰</span></button>
+      <nav class="site-nav" id="site-nav" aria-label="Main navigation"><ul><li><a href="index.html" aria-current="page">Home</a></li><li><a href="attractions.html" >Attractions</a></li><li><a href="favourites.html" >My Places <span class="nav-count" data-fav-count>0</span></a></li><li><a href="about.html" >About</a></li><li><a href="contact.html" >Contact</a></li></ul></nav>
+    </div>
+  </header>
+  <main id="main"><section class="hero"><div class="shell hero-grid"><div class="hero-copy"><p class="eyebrow">A CITY OF INVENTION &amp; CULTURE</p><h1>Find your kind of <em>Manchester.</em></h1><p class="lead">From iconic buildings to green spaces, discover places worth your time. Search, explore and build your own city shortlist.</p><div class="hero-actions"><a href="attractions.html" class="btn btn-accent">Explore attractions <span aria-hidden="true">↗</span></a><a href="favourites.html" class="btn btn-ghost">See my saved places</a></div><div class="hero-stat"><span class="stat-number">06</span><span>featured places<br>to explore</span><span class="divider-stat"></span><span class="stat-number">03</span><span>ways to discover<br>the city</span></div></div><div class="hero-art"><img id="hero-image" src="media/manchester-skyline.jpeg" onerror="this.onerror=null;this.src='media/manchester-skyline.svg'" alt="Photograph of the Manchester skyline at dusk" width="720" height="440"><button class="hero-next" id="hero-next" type="button" aria-label="Show next featured image">Next image →</button></div></div></section>
+<section class="intro-strip"><div class="shell strip-grid"><div><span class="strip-icon" aria-hidden="true">01</span><b>Find a place</b><p>Explore six Manchester highlights.</p></div><div><span class="strip-icon" aria-hidden="true">02</span><b>Filter your favourites</b><p>Search and save what interests you.</p></div><div><span class="strip-icon" aria-hidden="true">03</span><b>Plan your visit</b><p>Read more before you go.</p></div></div></section>
+<section class="section shell" aria-labelledby="feature-heading"><div class="section-heading"><div><p class="eyebrow">START EXPLORING</p><h2 id="feature-heading">Six places, endless stories</h2></div><a class="inline-link" href="attractions.html">Browse all attractions <span aria-hidden="true">→</span></a></div><div class="card-grid" id="featured-grid" data-featured="true"></div></section>
+<section class="band"><div class="shell cta-grid"><div><p class="eyebrow">MAKE IT YOUR CITY</p><h2>Already have a few places in mind?</h2><p>Build a list of favourites and return to them while planning your trip.</p></div><a href="favourites.html" class="btn btn-accent">View my places <span data-fav-count>0</span></a></div></section></main>
+  <footer class="site-footer"><div class="shell footer-inner"><div><b>Discover Manchester</b><p>Discover the best of Greater Manchester.</p></div><div><p>Explore responsibly. <a href="photo-credits.html">Photo credits</a>. Check venue details before travelling.</p><p>© 2026 Discover Manchester.</p></div></div></footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

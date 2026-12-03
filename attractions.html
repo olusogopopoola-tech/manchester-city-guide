@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Search Manchester attractions and filter by landmarks, museums, parks or culture.">
+  <meta name="theme-color" content="#112c37">
+  <title>Attractions | Discover Manchester</title>
+  <link rel="stylesheet" href="css/mobile.css">
+  <link rel="stylesheet" href="css/desktop.css" media="screen and (min-width: 640px)">
+  <script src="js/data.js" defer></script>
+  <script src="js/main.js" defer></script>
+</head>
+<body class="">
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="index.html" aria-label="Discover Manchester home"><span class="brand-mark" aria-hidden="true">M<span class="brand-dot">.</span></span><span class="brand-text">DISCOVER <b>MANCHESTER</b><small>YOUR CITY, YOUR WAY</small></span></a>
+      <button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open navigation"><span aria-hidden="true">☰</span></button>
+      <nav class="site-nav" id="site-nav" aria-label="Main navigation"><ul><li><a href="index.html" >Home</a></li><li><a href="attractions.html" aria-current="page">Attractions</a></li><li><a href="favourites.html" >My Places <span class="nav-count" data-fav-count>0</span></a></li><li><a href="about.html" >About</a></li><li><a href="contact.html" >Contact</a></li></ul></nav>
+    </div>
+  </header>
+  <main id="main"><section class="page-banner"><div class="shell"><p class="eyebrow">THE MANCHESTER EDIT</p><h1>Places to <em>explore.</em></h1><p class="lead narrow">Find somewhere new. Search by name or keyword, or narrow down by category.</p></div></section><section class="shell section" aria-labelledby="listing-heading"><div class="toolbar"><div class="search-wrap"><label for="search">Search attractions</label><input id="search" type="search" placeholder="Try museum, city centre or garden…" autocomplete="off"></div><div class="filter-wrap"><span id="category-label">Filter by category</span><div class="filter-buttons" role="group" aria-labelledby="category-label"><button type="button" class="filter-btn active" data-category="All" aria-pressed="true">All</button><button type="button" class="filter-btn" data-category="Landmark" aria-pressed="false">Landmarks</button><button type="button" class="filter-btn" data-category="Museum" aria-pressed="false">Museums</button><button type="button" class="filter-btn" data-category="Park" aria-pressed="false">Parks</button><button type="button" class="filter-btn" data-category="Culture" aria-pressed="false">Culture</button></div></div></div><div class="results-row"><h2 id="listing-heading">Explore the collection</h2><p id="results-count" role="status" aria-live="polite">6 places</p></div><div class="card-grid" id="attraction-grid"></div><p id="no-results" class="empty-state" hidden>No attractions match your search. Try a different word or choose All.</p></section></main>
+  <footer class="site-footer"><div class="shell footer-inner"><div><b>Discover Manchester</b><p>Discover the best of Greater Manchester.</p></div><div><p>Explore responsibly. <a href="photo-credits.html">Photo credits</a>. Check venue details before travelling.</p><p>© 2026 Discover Manchester.</p></div></div></footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
